@@ -9,10 +9,10 @@
 1. Click on logout
 
 
-* Google Login API services:
-* Click on home 
-* Click on google login
-* It will redirect to new page
-* Select your email
-* Enter your password
-* If the user exists already it will login to that user’s account else create a new account and then login to that account
+Google Login API services:
+1. Click on home 
+1. Click on google login
+1. It will redirect to new page
+1. Select your email
+1. Enter your password
+1. If the user exists already it will login to that user’s account else create a new account and then login to that account
