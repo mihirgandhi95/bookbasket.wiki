@@ -1,0 +1,1 @@
+This page describes how New York Times API is used
