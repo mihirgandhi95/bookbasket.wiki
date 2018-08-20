@@ -1,0 +1,1 @@
+This pages describes what the admin user can do
