@@ -1,1 +1,1 @@
-This page describes how New York Times API is used
+[New York Times API](https://developer.nytimes.com/)
