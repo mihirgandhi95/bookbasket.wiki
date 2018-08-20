@@ -1,1 +1,1 @@
-This page describes how google books API is used.
+[Google Books API](https://developers.google.com/books/)
